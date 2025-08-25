@@ -1,0 +1,2 @@
+# SHIFT2025Java
+Test task, CFT SHIFT
